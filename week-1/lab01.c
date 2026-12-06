@@ -1,17 +1,14 @@
-#include <stdio.h>
-#include <stdlib.h>
-
-// กำหนดค่าคงที่ PI มีค่า 22.0/7
-#define PI 22.0/7
-
+#include<stdio.h>
 int main()
 {
-  float radius = 1.5;
-  //-------------------
-  float volume;
-  volume = (4.0 / 3.0) * PI * radius * radius * radius;
-  printf("The volume of this sphere is %.2f", volume);
-
+  float preGrade = 1.75;
+  int preCredit = 21;
+  int credit = 18;
+  float requiredGrade = 2.00;
+  //-------------------------
+  float gpa;
+  gpa = (requiredGrade * (preCredit + credit) - preGrade * preCredit) / credit;
+  printf("The GPA this semester should be %.2f", gpa);
 
 
   
