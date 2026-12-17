@@ -1,15 +1,19 @@
 #include <stdio.h>
+#include <stdlib.h>
 int main()
 {
-  int amount = 50;
-  //-------------------
-  int b50 = amount / 50;
-  int b20 = (amount % 50) / 20;
-  int b5 = (amount % 50 % 20) / 5;
-  int b1 = amount % 50 % 20 % 5;
-   printf("1: %d\n", b1);
-   printf("5: %d\n", b5);
-   printf("20: %d\n", b20);
-   printf("50: %d\n", b50);
-  return 0;
+    char hour_str[4], min_str[4];
+    int hour, minute;
+    
+    printf("Enter hour: ");
+    fgets(hour_str, 4, stdin);
+    
+    printf("Enter minute: ");
+    fgets(min_str, 4, stdin);
+    
+    hour = atoi(hour_str);
+    minute = atoi(min_str);
+    
+    printf("Time is %02d:%02d\n", hour, minute);
+    return 0;
 }
